@@ -1,0 +1,8 @@
+@font-face{
+    src: url(fonts/Roboto-VariableFont_wdth\,wght.ttf);
+    font-family:Roboto Variable
+}
+
+body{
+    background-color:rgb(99, 113, 79)
+}
